@@ -45,8 +45,8 @@ Coming soon! I'm currently working on building practical data analytics projects
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/jaisurya2003
-- LinkedIn: Add your LinkedIn profile here.
-- Email: Add your professional email here.
+- LinkedIn: www.linkedin.com/in/jaisurya18
+- Email: muttukurujaisurya8@gmail.com
 
 ---
 
